@@ -132,78 +132,58 @@ const abuKalam = {
 </div>
 
 <br />
-<!-- ==================== 02. TECH STACK ECOSYSTEM ==================== -->
-<h2>
-  <img src="https://api.iconify.design/lucide:cpu.svg?color=%23a855f7&width=26&height=26" align="center" alt="Tech Stack Icon" />
-  &nbsp;Senior Full-Stack Tech Ecosystem
-</h2>
 
-<p>
-  Production-tested tools and frameworks I use to design, build, test, and scale modern applications.
-</p>
-
+<!-- ==================== 02. TECH STACK ECOSYSTEM (FULL-WIDTH & ANIMATED) ==================== -->
 <div align="center">
-  <table>
-    <tr>
-      <th align="left" width="220">Domain</th>
-      <th align="left">Technologies &amp; Tooling</th>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:code-2.svg?color=%23c084fc&width=18&height=18" align="center" alt="Languages" />
-        &nbsp;<strong>Languages</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash" />
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:layers.svg?color=%23c084fc&width=18&height=18" align="center" alt="Frontend" />
-        &nbsp;<strong>Frontend &amp; 3D Web</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,threejs,vite,sass&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Material UI, Three.js, Vite, Sass" />
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:terminal.svg?color=%23c084fc&width=18&height=18" align="center" alt="Backend" />
-        &nbsp;<strong>Backend &amp; APIs</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,graphql,prisma&theme=dark" alt="Node.js, Express, NestJS, FastAPI, GraphQL, Prisma" />
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:database.svg?color=%23c084fc&width=18&height=18" align="center" alt="Databases" />
-        &nbsp;<strong>Databases &amp; Cache</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,supabase,firebase&theme=dark" alt="PostgreSQL, MongoDB, Redis, MySQL, Supabase, Firebase" />
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:cloud.svg?color=%23c084fc&width=18&height=18" align="center" alt="Cloud" />
-        &nbsp;<strong>Cloud &amp; DevOps</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,vercel,netlify,githubactions,cloudflare&theme=dark" alt="AWS, Docker, Kubernetes, Nginx, Linux, Vercel, Netlify, GitHub Actions, Cloudflare" />
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23c084fc&width=18&height=18" align="center" alt="Testing" />
-        &nbsp;<strong>Testing &amp; Workflow</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=jest,cypress,git,github,postman,figma,vscode,webpack&theme=dark" alt="Jest, Cypress, Git, GitHub, Postman, Figma, VS Code, Webpack" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,22:2E1065,50:6D28D9,78:2E1065,100:0D1117&height=52&text=02%20%7C%20SENIOR%20FULL-STACK%20TECH%20ECOSYSTEM&fontSize=19&fontColor=F3E8FF&fontAlignY=52&animation=twinkling" width="100%" alt="02 Senior Full-Stack Tech Ecosystem" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&repeat=true&width=960&height=34&lines=%3E+stack+--mode%3Dproduction+%7C+TypeScript+%2B+Next.js+%2B+Node.js;%3E+scale+--infra%3Dcloud+%7C+Docker+%2B+Kubernetes+%2B+AWS+%2B+Cloudflare;%3E+optimize+--cache%3Dredis+%7C+PostgreSQL+%2B+MongoDB+%2B+Prisma+ORM" width="100%" alt="Animated Tech Stack Terminal" />
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/01-LANGUAGES-1E1B4B?style=flat-square&logo=typescript&logoColor=C084FC&labelColor=6D28D9" alt="Languages" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,bash&theme=dark" height="38" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2400&pause=900&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=TypeScript+%26+JavaScript+(ESNext);Python+Scripting+%26+Bash+Automation;Strict+Types+%7C+Clean+Maintainable+Code" width="100%" alt="Languages Ticker" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/02-FRONTEND_%26_3D_WEB-1E1B4B?style=flat-square&logo=react&logoColor=C084FC&labelColor=6D28D9" alt="Frontend & 3D Web" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,threejs,vite,sass&theme=dark" height="38" alt="React, Next.js, Redux, Tailwind CSS, Material UI, Three.js, Vite, Sass" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2700&pause=1000&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=Next.js+SSR%2FISR+%26+React+Architecture;Tailwind+CSS%2C+MUI+%26+Design+Systems;Interactive+3D+WebGL+with+Three.js" width="100%" alt="Frontend Ticker" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/03-BACKEND_%26_APIS-1E1B4B?style=flat-square&logo=nodedotjs&logoColor=C084FC&labelColor=6D28D9" alt="Backend & APIs" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,graphql,prisma&theme=dark" height="38" alt="Node.js, Express, NestJS, FastAPI, GraphQL, Prisma" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2500&pause=1100&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=Node.js%2C+Express+%26+NestJS+Microservices;FastAPI%2C+GraphQL+%26+Prisma+ORM;High-Throughput+REST+%26+WebSockets" width="100%" alt="Backend Ticker" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/04-DATABASES_%26_CACHE-1E1B4B?style=flat-square&logo=postgresql&logoColor=C084FC&labelColor=6D28D9" alt="Databases & Cache" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,supabase,firebase&theme=dark" height="38" alt="PostgreSQL, MongoDB, Redis, MySQL, Supabase, Firebase" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2800&pause=950&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=PostgreSQL%2C+MongoDB+%26+MySQL+Modeling;Sub-ms+Redis+Caching+%26+Pub%2FSub;Supabase+%26+Firebase+Cloud+Backends" width="100%" alt="Databases Ticker" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/05-CLOUD_%26_DEVOPS-1E1B4B?style=flat-square&logo=docker&logoColor=C084FC&labelColor=6D28D9" alt="Cloud & DevOps" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,vercel,netlify,githubactions,cloudflare&theme=dark" height="38" alt="AWS, Docker, Kubernetes, Nginx, Linux, Vercel, Netlify, GitHub Actions, Cloudflare" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2600&pause=1050&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=Docker%2C+Kubernetes+%26+Nginx+Proxies;AWS%2C+Vercel%2C+Netlify+%26+Cloudflare;Zero-Downtime+GitHub+Actions+CI%2FCD" width="100%" alt="Cloud Ticker" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=3" width="480" alt="" /><br />
+      <img src="https://img.shields.io/badge/06-TESTING_%26_WORKFLOW-1E1B4B?style=flat-square&logo=jest&logoColor=C084FC&labelColor=6D28D9" alt="Testing & Workflow" /><br /><br />
+      <img src="https://skillicons.dev/icons?i=jest,cypress,git,github,postman,figma,vscode,webpack&theme=dark" height="38" alt="Jest, Cypress, Git, GitHub, Postman, Figma, VS Code, Webpack" /><br />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=12&duration=2900&pause=900&color=A78BFA&vCenter=true&repeat=true&width=440&height=24&lines=Automated+Unit+%26+E2E+with+Jest+%26+Cypress;Git%2C+GitHub%2C+Postman+%26+API+Testing;Figma+to+Production+UI+Engineering" width="100%" alt="Testing Ticker" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -212,8 +192,7 @@ const abuKalam = {
 </div>
 
 <br />
-
-<!-- ==================== 03. CORE ENGINEERING CAPABILITIES ==================== -->
+<br /><!-- ==================== 03. CORE ENGINEERING CAPABILITIES ==================== -->
 <h2>
   <img src="https://api.iconify.design/lucide:layers.svg?color=%23a855f7&width=26&height=26" align="center" alt="Architecture Icon" />
   &nbsp;Engineering Capabilities &amp; Architecture
