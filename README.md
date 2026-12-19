@@ -51,8 +51,7 @@
 
 <!-- ==================== 01. EXECUTIVE SUMMARY ==================== -->
 <h2>
-  <img src="https://api.iconify.design/lucide:terminal.svg?color=%23a855f7&width=26&height=26" align="center" alt="About Icon" />
-  &nbsp;Executive Summary
+  <img src="https://img.shields.io/badge/01-EXECUTIVE_SUMMARY-1E1B4B?style=for-the-badge&logo=gnubash&logoColor=C084FC&labelColor=6D28D9" alt="01 Executive Summary" />
 </h2>
 
 <blockquote>
@@ -63,38 +62,48 @@
   I'm <strong>Abu Kalam</strong>, a <strong>Senior Full-Stack Web Developer</strong> based in <strong>Joypurhat, Bangladesh</strong>, building production-grade web applications from initial architecture to cloud deployment. I combine modern frontend frameworks, interactive 3D WebGL experiences, and fault-tolerant backend systems to ship software engineered for scale.
 </p>
 
+<br />
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p>
-        <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23c084fc&width=18&height=18" align="center" alt="Education" />
-        &nbsp;<strong>Education:</strong> B.Sc. in Electrical &amp; Electronic Engineering (EEE), BSMRSTU <em>(2019–2020)</em>
-      </p>
-      <p>
-        <img src="https://api.iconify.design/lucide:map-pin.svg?color=%23c084fc&width=18&height=18" align="center" alt="Location" />
-        &nbsp;<strong>Location:</strong> Narikeli, Joypurhat, Bangladesh &bull; Remote Worldwide
-      </p>
-      <p>
-        <img src="https://api.iconify.design/lucide:globe.svg?color=%23c084fc&width=18&height=18" align="center" alt="Portfolio" />
-        &nbsp;<strong>Flagship Portfolio:</strong> <a href="https://tkgaming.online" target="_blank"><strong>tkgaming.online</strong></a>
-      </p>
+      <img src="https://img.shields.io/badge/EDUCATION-1E1B4B?style=flat-square&logo=googlescholar&logoColor=C084FC" alt="Education" /><br />
+      <strong>B.Sc. in Electrical &amp; Electronic Engineering (EEE)</strong><br />
+      <sub>BSMRSTU &bull; Session 2019–2020</sub>
     </td>
     <td width="50%" valign="top">
-      <p>
-        <img src="https://api.iconify.design/lucide:code-2.svg?color=%23c084fc&width=18&height=18" align="center" alt="Stack" />
-        &nbsp;<strong>Core Stack:</strong> TypeScript, Next.js, React, Node.js, NestJS, PostgreSQL &amp; MongoDB
-      </p>
-      <p>
-        <img src="https://api.iconify.design/lucide:briefcase.svg?color=%23c084fc&width=18&height=18" align="center" alt="Availability" />
-        &nbsp;<strong>Focus Areas:</strong> Full-Stack Engineering, SaaS Architecture &amp; Custom Web Platforms
-      </p>
-      <p>
-        <img src="https://api.iconify.design/lucide:mail.svg?color=%23c084fc&width=18&height=18" align="center" alt="Email" />
-        &nbsp;<strong>Direct Contact:</strong> <a href="mailto:akwebdev69@gmail.com">akwebdev69@gmail.com</a>
-      </p>
+      <img src="https://img.shields.io/badge/CORE_STACK-1E1B4B?style=flat-square&logo=typescript&logoColor=C084FC" alt="Core Stack" /><br />
+      <strong>TypeScript, Next.js, React, Node.js &amp; NestJS</strong><br />
+      <sub>PostgreSQL &bull; MongoDB &bull; Redis &bull; Prisma</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/LOCATION-1E1B4B?style=flat-square&logo=googlemaps&logoColor=C084FC" alt="Location" /><br />
+      <strong>Narikeli, Joypurhat, Bangladesh</strong><br />
+      <sub>Available for Remote Worldwide (UTC+6)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/FOCUS_AREAS-1E1B4B?style=flat-square&logo=stackblitz&logoColor=C084FC" alt="Focus Areas" /><br />
+      <strong>Full-Stack Engineering &amp; SaaS Architecture</strong><br />
+      <sub>Custom Web Platforms &bull; 3D Web (Three.js)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/FLAGSHIP_PORTFOLIO-1E1B4B?style=flat-square&logo=googlechrome&logoColor=C084FC" alt="Portfolio" /><br />
+      <a href="https://tkgaming.online" target="_blank"><strong>tkgaming.online</strong></a><br />
+      <sub>Live Production Builds &amp; Interactive Showcases</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/DIRECT_CONTACT-1E1B4B?style=flat-square&logo=gmail&logoColor=C084FC" alt="Direct Contact" /><br />
+      <a href="mailto:akwebdev69@gmail.com"><strong>akwebdev69@gmail.com</strong></a><br />
+      <sub>Open to Senior Roles &amp; Freelance Consulting</sub>
     </td>
   </tr>
 </table>
+
+<br />
 
 ```typescript
 const abuKalam = {
@@ -118,7 +127,6 @@ const abuKalam = {
 </div>
 
 <br />
-
 <!-- ==================== 02. TECH STACK ECOSYSTEM ==================== -->
 <h2>
   <img src="https://api.iconify.design/lucide:cpu.svg?color=%23a855f7&width=26&height=26" align="center" alt="Tech Stack Icon" />
