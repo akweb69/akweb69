@@ -1,10 +1,5 @@
 <a id="top"></a>
 
-<!-- ==================== ANIMATED PURPLE WAVE HEADER ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B0764,70:7C3AED,100:C084FC&height=95&section=header&animation=fadeIn" width="100%" alt="Animated Purple Wave Header" />
-</div>
-
 <!-- ==================== HERO BANNER ==================== -->
 <div align="center">
   <a href="https://tkgaming.online" target="_blank">
