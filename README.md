@@ -64,14 +64,16 @@
 
 <br />
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/EDUCATION-1E1B4B?style=flat-square&logo=googlescholar&logoColor=C084FC" alt="Education" /><br />
       <strong>B.Sc. in Electrical &amp; Electronic Engineering (EEE)</strong><br />
       <sub>BSMRSTU &bull; Session 2019–2020</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/CORE_STACK-1E1B4B?style=flat-square&logo=typescript&logoColor=C084FC" alt="Core Stack" /><br />
       <strong>TypeScript, Next.js, React, Node.js &amp; NestJS</strong><br />
       <sub>PostgreSQL &bull; MongoDB &bull; Redis &bull; Prisma</sub>
@@ -79,11 +81,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/LOCATION-1E1B4B?style=flat-square&logo=googlemaps&logoColor=C084FC" alt="Location" /><br />
       <strong>Narikeli, Joypurhat, Bangladesh</strong><br />
       <sub>Available for Remote Worldwide (UTC+6)</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/FOCUS_AREAS-1E1B4B?style=flat-square&logo=stackblitz&logoColor=C084FC" alt="Focus Areas" /><br />
       <strong>Full-Stack Engineering &amp; SaaS Architecture</strong><br />
       <sub>Custom Web Platforms &bull; 3D Web (Three.js)</sub>
@@ -91,18 +95,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/FLAGSHIP_PORTFOLIO-1E1B4B?style=flat-square&logo=googlechrome&logoColor=C084FC" alt="Portfolio" /><br />
       <a href="https://tkgaming.online" target="_blank"><strong>tkgaming.online</strong></a><br />
       <sub>Live Production Builds &amp; Interactive Showcases</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:C084FC,100:0D1117&height=2" width="400" height="2" alt="" /><br />
       <img src="https://img.shields.io/badge/DIRECT_CONTACT-1E1B4B?style=flat-square&logo=gmail&logoColor=C084FC" alt="Direct Contact" /><br />
       <a href="mailto:akwebdev69@gmail.com"><strong>akwebdev69@gmail.com</strong></a><br />
       <sub>Open to Senior Roles &amp; Freelance Consulting</sub>
     </td>
   </tr>
 </table>
-
 <br />
 
 ```typescript
