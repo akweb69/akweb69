@@ -1,109 +1,491 @@
 <a id="top"></a>
 
+<!-- ==================== ANIMATED PURPLE WAVE HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:6D28D9,100:A855F7&height=80&section=header" alt="" />
-  <a href="https://tkgaming.online">
-    <img width="100%" src="https://res.cloudinary.com/dclc3kf8j/image/upload/v1797696101/Gemini_Generated_Image_fbfd07ffd77082a1_go9wip.jpg" alt="Abu Kalam — Senior Full-Stack Web Developer" />
-  </a>
-  <br /><br />
-  <img width="90%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=A855F7&center=true&vCenter=true&repeat=true&width=850&height=45&lines=Senior+Full-Stack+Web+Developer;Building+with+TypeScript+%26+Next.js;Scalable+APIs+%26+Cloud+Architecture;Interactive+3D+Web+Experiences" alt="Full-stack development specialties" />
-  <br />
-  <a href="https://tkgaming.online"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/akweb69"><img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:akwebdev69@gmail.com"><img src="https://img.shields.io/badge/Email-1E1B4B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <br /><br />
-  <img src="https://img.shields.io/badge/Available_for_work-059669?style=flat-square" alt="Available for work" />
-  <img src="https://img.shields.io/badge/Remote-Bangladesh-6D28D9?style=flat-square" alt="Based in Bangladesh" />
-  <img src="https://komarev.com/ghpvc/?username=akweb69&label=Profile%20views&color=6D28D9&style=flat-square" alt="Profile views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B0764,70:7C3AED,100:C084FC&height=95&section=header&animation=fadeIn" width="100%" alt="Animated Purple Wave Header" />
 </div>
 
-## 👋 Executive Summary
+<!-- ==================== HERO BANNER ==================== -->
+<div align="center">
+  <a href="https://tkgaming.online" target="_blank">
+    <img src="https://res.cloudinary.com/dclc3kf8j/image/upload/v1797696101/Gemini_Generated_Image_fbfd07ffd77082a1_go9wip.jpg" alt="Abu Kalam - Senior Full-Stack Web Developer" width="100%" />
+  </a>
+</div>
 
-I'm **Abu Kalam**, a Senior Full-Stack Web Developer based in **Joypurhat, Bangladesh**. I build production-ready web platforms with a focus on responsive interfaces, reliable APIs, and maintainable architecture. My work spans TypeScript applications, real-time systems, and interactive 3D experiences.
+<br />
 
-| | |
-| --- | --- |
-| 🎓 **Education** | B.Sc. in Electrical & Electronic Engineering, BSMRSTU · 2019–2020 session |
-| 📍 **Location** | Narikeli, Joypurhat, Bangladesh · Remote worldwide |
-| 💼 **Focus** | Full-stack engineering, system architecture, custom web platforms |
-| 🌐 **Portfolio** | [tkgaming.online](https://tkgaming.online) |
+<!-- ==================== ANIMATED TYPING SUBTITLE ==================== -->
+<div align="center">
+  <a href="https://tkgaming.online" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1100&color=C084FC&center=true&vCenter=true&repeat=true&width=920&height=46&lines=Senior+Full-Stack+Web+Developer+%7C+MERN+%26+Next.js;Architecting+Scalable+APIs%2C+Cloud+%26+Microservices;Crafting+High-Performance+UIs+%26+3D+Web+(Three.js);Shipping+Production+Software+with+Clean+Architecture" alt="Animated Typing Headline" />
+  </a>
+</div>
 
-## 🛠️ Tech Stack
+<br />
+
+<!-- ==================== QUICK ACTION & LIVE STATUS BAR ==================== -->
+<div align="center">
+  <a href="https://tkgaming.online" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/abukalam1" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=C084FC" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/akweb69" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=C084FC" alt="GitHub" />
+  </a>
+  <a href="mailto:akwebdev69@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-1E1B4B?style=for-the-badge&logo=gmail&logoColor=C084FC" alt="Email Me" />
+  </a>
+  <a href="https://wa.me/8801768037870" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-1E1B4B?style=for-the-badge&logo=whatsapp&logoColor=C084FC" alt="WhatsApp" />
+  </a>
+  <br />
+  <img src="https://img.shields.io/badge/Status-Open_to_Work-10B981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Timezone-UTC%2B6_(Remote_Worldwide)-3B0764?style=for-the-badge&logo=clockify&logoColor=C084FC" alt="Remote Worldwide" />
+  <img src="https://komarev.com/ghpvc/?username=akweb69&label=PROFILE_VIEWS&color=6D28D9&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 01. EXECUTIVE SUMMARY ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:terminal.svg?color=%23a855f7&width=26&height=26" align="center" alt="About Icon" />
+  &nbsp;Executive Summary
+</h2>
+
+<blockquote>
+  <strong>End-to-end engineering with an obsession for speed, clean architecture, and memorable UX.</strong>
+</blockquote>
+
+<p>
+  I'm <strong>Abu Kalam</strong>, a <strong>Senior Full-Stack Web Developer</strong> based in <strong>Joypurhat, Bangladesh</strong>, building production-grade web applications from initial architecture to cloud deployment. I combine modern frontend frameworks, interactive 3D WebGL experiences, and fault-tolerant backend systems to ship software engineered for scale.
+</p>
 
 <table>
   <tr>
-    <td><strong>Languages</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,py,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash" /></td>
-  </tr>
-  <tr>
-    <td><strong>Frontend & 3D</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,threejs,vite,sass&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Material UI, Three.js, Vite, Sass" /></td>
-  </tr>
-  <tr>
-    <td><strong>Backend & APIs</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,graphql,prisma&theme=dark" alt="Node.js, Express, NestJS, FastAPI, GraphQL, Prisma" /></td>
-  </tr>
-  <tr>
-    <td><strong>Data & Cache</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,supabase,firebase&theme=dark" alt="PostgreSQL, MongoDB, Redis, MySQL, Supabase, Firebase" /></td>
-  </tr>
-  <tr>
-    <td><strong>Cloud & DevOps</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,vercel,githubactions,cloudflare&theme=dark" alt="AWS, Docker, Kubernetes, Nginx, Linux, Vercel, GitHub Actions, Cloudflare" /></td>
-  </tr>
-  <tr>
-    <td><strong>Testing & Tools</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=jest,cypress,git,github,postman,figma,vscode&theme=dark" alt="Jest, Cypress, Git, GitHub, Postman, Figma, VS Code" /></td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23c084fc&width=18&height=18" align="center" alt="Education" />
+        &nbsp;<strong>Education:</strong> B.Sc. in Electrical &amp; Electronic Engineering (EEE), BSMRSTU <em>(2019–2020)</em>
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:map-pin.svg?color=%23c084fc&width=18&height=18" align="center" alt="Location" />
+        &nbsp;<strong>Location:</strong> Narikeli, Joypurhat, Bangladesh &bull; Remote Worldwide
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:globe.svg?color=%23c084fc&width=18&height=18" align="center" alt="Portfolio" />
+        &nbsp;<strong>Flagship Portfolio:</strong> <a href="https://tkgaming.online" target="_blank"><strong>tkgaming.online</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide:code-2.svg?color=%23c084fc&width=18&height=18" align="center" alt="Stack" />
+        &nbsp;<strong>Core Stack:</strong> TypeScript, Next.js, React, Node.js, NestJS, PostgreSQL &amp; MongoDB
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:briefcase.svg?color=%23c084fc&width=18&height=18" align="center" alt="Availability" />
+        &nbsp;<strong>Focus Areas:</strong> Full-Stack Engineering, SaaS Architecture &amp; Custom Web Platforms
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:mail.svg?color=%23c084fc&width=18&height=18" align="center" alt="Email" />
+        &nbsp;<strong>Direct Contact:</strong> <a href="mailto:akwebdev69@gmail.com">akwebdev69@gmail.com</a>
+      </p>
+    </td>
   </tr>
 </table>
 
-## ⚙️ Engineering Capabilities
+```typescript
+const abuKalam = {
+  role: "Senior Full-Stack Web Developer",
+  portfolio: "[https://tkgaming.online](https://tkgaming.online)",
+  specialization: ["MERN Stack", "Next.js SSR/ISR", "TypeScript", "Cloud-Native APIs", "Three.js 3D Web"],
+  engineeringFocus: [
+    "High-Throughput REST & GraphQL Microservices",
+    "Real-Time Gaming, E-Commerce & SaaS Dashboards",
+    "Database Indexing, Redis Caching & Query Tuning",
+    "Dockerized CI/CD Pipelines on AWS & Cloudflare"
+  ],
+  mindset: "Clean architecture, measurable performance, zero compromises on UX."
+} as const;
+```
 
-| Area | What I build |
-| --- | --- |
-| **Frontend** | Responsive React and Next.js applications, reusable UI systems, SSR and ISR, and Three.js visuals. |
-| **Backend** | Modular REST and GraphQL services, authentication, role-based access, and real-time WebSocket workflows. |
-| **Data** | Relational and document schemas, indexing, query tuning, Redis caching, and type-safe data access. |
-| **Delivery** | Docker-based deployments, CI/CD with GitHub Actions, cloud hosting, and automated tests. |
-
-## 🚀 Featured Portfolio
+<br />
 
 <div align="center">
-  <a href="https://tkgaming.online">
-    <img src="https://img.shields.io/badge/Explore_Live_Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore live portfolio" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 02. TECH STACK ECOSYSTEM ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:cpu.svg?color=%23a855f7&width=26&height=26" align="center" alt="Tech Stack Icon" />
+  &nbsp;Senior Full-Stack Tech Ecosystem
+</h2>
+
+<p>
+  Production-tested tools and frameworks I use to design, build, test, and scale modern applications.
+</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <th align="left" width="220">Domain</th>
+      <th align="left">Technologies &amp; Tooling</th>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:code-2.svg?color=%23c084fc&width=18&height=18" align="center" alt="Languages" />
+        &nbsp;<strong>Languages</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:layers.svg?color=%23c084fc&width=18&height=18" align="center" alt="Frontend" />
+        &nbsp;<strong>Frontend &amp; 3D Web</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,threejs,vite,sass&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Material UI, Three.js, Vite, Sass" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:terminal.svg?color=%23c084fc&width=18&height=18" align="center" alt="Backend" />
+        &nbsp;<strong>Backend &amp; APIs</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,graphql,prisma&theme=dark" alt="Node.js, Express, NestJS, FastAPI, GraphQL, Prisma" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:database.svg?color=%23c084fc&width=18&height=18" align="center" alt="Databases" />
+        &nbsp;<strong>Databases &amp; Cache</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,supabase,firebase&theme=dark" alt="PostgreSQL, MongoDB, Redis, MySQL, Supabase, Firebase" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:cloud.svg?color=%23c084fc&width=18&height=18" align="center" alt="Cloud" />
+        &nbsp;<strong>Cloud &amp; DevOps</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,vercel,netlify,githubactions,cloudflare&theme=dark" alt="AWS, Docker, Kubernetes, Nginx, Linux, Vercel, Netlify, GitHub Actions, Cloudflare" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23c084fc&width=18&height=18" align="center" alt="Testing" />
+        &nbsp;<strong>Testing &amp; Workflow</strong>
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=jest,cypress,git,github,postman,figma,vscode,webpack&theme=dark" alt="Jest, Cypress, Git, GitHub, Postman, Figma, VS Code, Webpack" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 03. CORE ENGINEERING CAPABILITIES ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:layers.svg?color=%23a855f7&width=26&height=26" align="center" alt="Architecture Icon" />
+  &nbsp;Engineering Capabilities &amp; Architecture
+</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:code-2.svg?color=%23c084fc&width=20&height=20" align="center" alt="Frontend" />
+        &nbsp;Frontend &amp; Interactive UI Systems
+      </h3>
+      <ul>
+        <li>Scalable SPAs &amp; SSR/ISR web apps built with <strong>Next.js</strong>, <strong>React</strong>, and <strong>TypeScript</strong>.</li>
+        <li>Modular design systems and responsive UIs crafted with <strong>Tailwind CSS</strong> &amp; <strong>Material UI</strong>.</li>
+        <li>Real-time dashboards, micro-interactions, and 3D WebGL showcases powered by <strong>Three.js</strong>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:cpu.svg?color=%23c084fc&width=20&height=20" align="center" alt="Backend" />
+        &nbsp;Backend, APIs &amp; Microservices
+      </h3>
+      <ul>
+        <li>Clean, modular server architectures using <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>NestJS</strong>, and <strong>FastAPI</strong>.</li>
+        <li>Hardened <strong>REST</strong> &amp; <strong>GraphQL</strong> APIs with JWT/OAuth2 authentication, RBAC, and rate limiting.</li>
+        <li>Real-time WebSocket engines, payment webhooks, and resilient background job queues.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:database.svg?color=%23c084fc&width=20&height=20" align="center" alt="Database" />
+        &nbsp;Database Architecture &amp; Caching
+      </h3>
+      <ul>
+        <li>Relational &amp; NoSQL schema modeling, indexing, and query tuning in <strong>PostgreSQL</strong>, <strong>MongoDB</strong>, and <strong>MySQL</strong>.</li>
+        <li>Sub-millisecond caching, session stores, and pub/sub pipelines powered by <strong>Redis</strong>.</li>
+        <li>Type-safe ORM workflows with <strong>Prisma</strong> alongside managed cloud platforms like <strong>Supabase</strong> &amp; <strong>Firebase</strong>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:cloud.svg?color=%23c084fc&width=20&height=20" align="center" alt="DevOps" />
+        &nbsp;Cloud, DevOps &amp; Quality Assurance
+      </h3>
+      <ul>
+        <li>Containerization, reverse proxies, and orchestration with <strong>Docker</strong>, <strong>Kubernetes</strong>, and <strong>Nginx</strong>.</li>
+        <li>Zero-downtime CI/CD automation via <strong>GitHub Actions</strong> deploying to <strong>AWS</strong>, <strong>Vercel</strong>, and <strong>Cloudflare</strong>.</li>
+        <li>Production confidence backed by unit, integration, and E2E testing in <strong>Jest</strong> &amp; <strong>Cypress</strong>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 04. FEATURED SHOWCASE & STANDARDS ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:rocket.svg?color=%23a855f7&width=26&height=26" align="center" alt="Featured Work Icon" />
+  &nbsp;Featured Showcase &amp; Engineering Standards
+</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:globe.svg?color=%23c084fc&width=20&height=20" align="center" alt="Flagship" />
+        &nbsp;Live Portfolio &amp; Flagship Platform
+      </h3>
+      <p>
+        Explore live production deployments, full-stack architectures, high-craft UI systems, and real-time web &amp; gaming experiences:
+      </p>
+      <p>
+        <a href="https://tkgaming.online" target="_blank">
+          <img src="https://img.shields.io/badge/Launch-tkgaming.online-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit tkgaming.online" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/akweb69?tab=repositories" target="_blank">
+          <img src="https://img.shields.io/badge/Explore-Repositories-1E1B4B?style=for-the-badge&logo=github&logoColor=C084FC" alt="Explore Repositories" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23c084fc&width=20&height=20" align="center" alt="Standards" />
+        &nbsp;Core Engineering Standards
+      </h3>
+      <ul>
+        <li><strong>Clean &amp; Typed Code:</strong> Strict TypeScript, SOLID design patterns, and maintainable modules.</li>
+        <li><strong>Performance First:</strong> SSR/ISR rendering, Redis caching, bundle splitting, and Core Web Vitals tuning.</li>
+        <li><strong>Security by Design:</strong> Input validation, encrypted auth flows, and granular role-based access control.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>&nbsp;⚡ Expand: How I Deliver Production Systems (4-Stage Workflow)</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <th align="center">01 &bull; Discovery &amp; Architecture</th>
+      <th align="center">02 &bull; Core Engineering</th>
+      <th align="center">03 &bull; Optimization &amp; QA</th>
+      <th align="center">04 &bull; Cloud Delivery</th>
+    </tr>
+    <tr>
+      <td valign="top">System design, DB schema modeling, API contracts, and UI wireframes.</td>
+      <td valign="top">Type-safe frontend &amp; backend modules with clean Git workflows.</td>
+      <td valign="top">Jest/Cypress testing, security audits, caching, and Web Vitals tuning.</td>
+      <td valign="top">Dockerized CI/CD pipelines, monitoring, and zero-downtime releases.</td>
+    </tr>
+  </table>
+</details>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 05. LIVE GITHUB ANALYTICS ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:activity.svg?color=%23a855f7&width=26&height=26" align="center" alt="Analytics Icon" />
+  &nbsp;Live GitHub Analytics &amp; Achievements
+</h2>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="52%">
+        <img height="185" src="https://github-readme-stats.vercel.app/api?username=akweb69&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&bg_color=0D1117&title_color=C084FC&text_color=E2E8F0&icon_color=A855F7&border_color=6D28D9&border_radius=12" alt="GitHub Stats" />
+      </td>
+      <td align="center" width="48%">
+        <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akweb69&layout=compact&langs_count=8&disable_animations=false&bg_color=0D1117&title_color=C084FC&text_color=E2E8F0&border_color=6D28D9&border_radius=12" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akweb69&background=0D1117&border=6D28D9&border_radius=12&stroke=4C1D95&ring=A855F7&fire=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C084FC&sideLabels=A855F7&dates=94A3B8" alt="GitHub Contribution Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akweb69&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&area_color=6D28D9&border_color=6D28D9&radius=12&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" width="98%" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/akweb69" target="_blank">
+    <img src="https://github-profile-trophy.vercel.app/?username=akweb69&theme=tokyonight&no-bg=true&margin-w=8&margin-h=8&column=7" alt="GitHub Trophies" width="98%" />
   </a>
-  <p>Explore my full-stack projects and interactive web work.</p>
 </div>
 
-## 🧭 Engineering Principles
-
-- **Maintainability** — Modular architecture, typed interfaces, and clear boundaries.
-- **Performance** — Caching, rendering strategies, and Core Web Vitals.
-- **Security** — Input validation, access controls, and secure authentication.
-- **Reliability** — Automated tests, observable services, and repeatable deployments.
-
-## 📊 GitHub Activity
+<br />
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=akweb69&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akweb69&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
-  <br /><br />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akweb69&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true" alt="Contribution activity graph" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
 </div>
 
-## ✨ Beyond Code
+<br />
 
-I value faith, integrity, family, and continuous learning. Outside development, I enjoy gaming and exploring new approaches to web graphics and interface design.
+<!-- ==================== 06. BEYOND CODE ==================== -->
+<h2>
+  <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23a855f7&width=26&height=26" align="center" alt="Beyond Code Icon" />
+  &nbsp;Beyond Code
+</h2>
 
-## 🤝 Connect
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide:heart.svg?color=%23c084fc&width=18&height=18" align="center" alt="Faith" />
+        &nbsp;<strong>Faith &amp; Values:</strong> Proud Muslim who values simplicity, discipline, and integrity in both life and engineering.
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:map-pin.svg?color=%23c084fc&width=18&height=18" align="center" alt="Roots" />
+        &nbsp;<strong>Roots &amp; Family:</strong> Proudly from Narikeli, Joypurhat — family is my greatest strength and daily motivation.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23c084fc&width=18&height=18" align="center" alt="Personal Note" />
+        &nbsp;<strong>Personal Note:</strong> Born November 1, 1999 — known for a calm mindset and keeping the signature beard sharp.
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide:gamepad-2.svg?color=%23c084fc&width=18&height=18" align="center" alt="Gaming" />
+        &nbsp;<strong>Off the Clock:</strong> Unwinding with <strong>Free Fire</strong> and exploring cutting-edge web graphics &amp; UI trends.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 <div align="center">
-  <p>Available for full-stack roles and selected collaborations.</p>
-  <a href="https://www.linkedin.com/in/abukalam1"><img src="https://img.shields.io/badge/LinkedIn-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://wa.me/8801768037870"><img src="https://img.shields.io/badge/WhatsApp-1E1B4B?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://www.facebook.com/profile.php?id=100012366829035"><img src="https://img.shields.io/badge/Facebook-1E1B4B?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:akwebdev69@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <br /><br />
-  <a href="#top">↑ Back to top</a>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:6D28D9,100:A855F7&height=110&section=footer&text=Let%27s%20Build%20Together&fontSize=22&fontColor=FFFFFF&fontAlignY=65" alt="Let's Build Together" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:4C1D95,50:C084FC,80:4C1D95,100:0D1117&height=2" width="100%" alt="Neon Purple Divider" />
+</div>
+
+<br />
+
+<!-- ==================== 07. CONNECT & COLLABORATE ==================== -->
+<div align="center">
+  <h2>
+    <img src="https://api.iconify.design/lucide:globe.svg?color=%23a855f7&width=26&height=26" align="center" alt="Connect Icon" />
+    &nbsp;Let's Connect &amp; Collaborate
+  </h2>
+  <p>
+    Have an ambitious product in mind, hiring a <strong>Senior Full-Stack Developer</strong>, or looking to collaborate?<br />
+    Drop a message anytime — I respond promptly.
+  </p>
+  <br />
+  <table>
+    <tr>
+      <td align="center" width="135">
+        <a href="https://tkgaming.online" target="_blank">
+          <img src="https://api.iconify.design/mdi:web.svg?color=%23c084fc&width=32&height=32" alt="Portfolio" /><br />
+          <strong>Portfolio</strong>
+        </a>
+      </td>
+      <td align="center" width="135">
+        <a href="https://www.linkedin.com/in/abukalam1" target="_blank">
+          <img src="https://api.iconify.design/mdi:linkedin.svg?color=%23c084fc&width=32&height=32" alt="LinkedIn" /><br />
+          <strong>LinkedIn</strong>
+        </a>
+      </td>
+      <td align="center" width="135">
+        <a href="https://github.com/akweb69" target="_blank">
+          <img src="https://api.iconify.design/mdi:github.svg?color=%23c084fc&width=32&height=32" alt="GitHub" /><br />
+          <strong>GitHub</strong>
+        </a>
+      </td>
+      <td align="center" width="135">
+        <a href="https://www.facebook.com/profile.php?id=100012366829035" target="_blank">
+          <img src="https://api.iconify.design/mdi:facebook.svg?color=%23c084fc&width=32&height=32" alt="Facebook" /><br />
+          <strong>Facebook</strong>
+        </a>
+      </td>
+      <td align="center" width="135">
+        <a href="https://wa.me/8801768037870" target="_blank">
+          <img src="https://api.iconify.design/mdi:whatsapp.svg?color=%23c084fc&width=32&height=32" alt="WhatsApp" /><br />
+          <strong>WhatsApp</strong>
+        </a>
+      </td>
+      <td align="center" width="135">
+        <a href="mailto:akwebdev69@gmail.com">
+          <img src="https://api.iconify.design/mdi:email.svg?color=%23c084fc&width=32&height=32" alt="Email" /><br />
+          <strong>Email</strong>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="#top">
+    <img src="https://api.iconify.design/lucide:arrow-up-circle.svg?color=%23c084fc&width=20&height=20" align="center" alt="Back to Top" />
+    <strong>&nbsp;Back to Top</strong>
+  </a>
+</div>
+
+<!-- ==================== ANIMATED PURPLE WAVE FOOTER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B0764,70:7C3AED,100:C084FC&height=135&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=22&fontColor=FFFFFF&fontAlignY=66&animation=twinkling" width="100%" alt="Animated Purple Footer" />
 </div>
