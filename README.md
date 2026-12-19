@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="300" src="https://i.ibb.co/MPz2h7h/git-cover.png"  />
+  <img height="600" src="https://res.cloudinary.com/dclc3kf8j/image/upload/v1797696101/Gemini_Generated_Image_fbfd07ffd77082a1_go9wip.jpg"  />
 </div>
 
 ## 🙋‍♂️ About Me
